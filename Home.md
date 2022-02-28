@@ -5,6 +5,9 @@ How to Choose the Right Database for **Charles English Club**?
 Firstly set aside the idea that you are going to find the one true database that is better than everything else.  Now before considering a specific database take some time and ask a few important questions related to your project… 
 
 
+How much data do you expect to store when the application is mature?
+
+
 https://aws.amazon.com/startups/start-building/how-to-choose-a-database/
 https://aws.amazon.com/gametech/databases/
 https://www.youtube.com/watch?v=eK_umMYxZfM
