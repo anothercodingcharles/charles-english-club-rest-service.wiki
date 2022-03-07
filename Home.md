@@ -8,6 +8,12 @@ Firstly set aside the idea that you are going to find the one true database that
 How much data do you expect to store when the application is mature?
 
 
+
+
+DynamoDB and Cassandra are equal in that both are highly scalable distributed systems.
+Cassandra can handle large volumes of data due to its distributed and decentralized servers, zero point of failure, and downtime.
+
+
 https://aws.amazon.com/startups/start-building/how-to-choose-a-database/
 https://aws.amazon.com/gametech/databases/
 https://www.youtube.com/watch?v=eK_umMYxZfM
